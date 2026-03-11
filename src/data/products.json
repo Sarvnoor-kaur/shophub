@@ -1,0 +1,542 @@
+[
+  {
+    "id": 1,
+    "title": "Wireless Bluetooth Headphones",
+    "category": "Electronics",
+    "price": 79.99,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500",
+    "rating": 4.5,
+    "description": "Premium wireless headphones with active noise cancellation, 30-hour battery life, and superior sound quality. Perfect for music lovers and professionals."
+  },
+  {
+    "id": 2,
+    "title": "Smart Watch Series 5",
+    "category": "Electronics",
+    "price": 299.99,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500",
+    "rating": 4.8,
+    "description": "Advanced smartwatch with health tracking, GPS, water resistance, and seamless smartphone integration. Track your fitness goals in style."
+  },
+  {
+    "id": 3,
+    "title": "Leather Laptop Bag",
+    "category": "Accessories",
+    "price": 89.99,
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500",
+    "rating": 4.3,
+    "description": "Genuine leather laptop bag with multiple compartments, padded protection, and adjustable shoulder strap. Professional and durable."
+  },
+  {
+    "id": 4,
+    "title": "Running Shoes Pro",
+    "category": "Fashion",
+    "price": 129.99,
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500",
+    "rating": 4.7,
+    "description": "High-performance running shoes with advanced cushioning technology, breathable mesh, and superior grip for all terrains."
+  },
+  {
+    "id": 5,
+    "title": "Stainless Steel Water Bottle",
+    "category": "Home",
+    "price": 24.99,
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=500",
+    "rating": 4.6,
+    "description": "Insulated stainless steel water bottle keeps drinks cold for 24 hours or hot for 12 hours. BPA-free and eco-friendly."
+  },
+  {
+    "id": 6,
+    "title": "Wireless Gaming Mouse",
+    "category": "Electronics",
+    "price": 59.99,
+    "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=500",
+    "rating": 4.4,
+    "description": "Ergonomic wireless gaming mouse with customizable RGB lighting, programmable buttons, and precision sensor for competitive gaming."
+  },
+  {
+    "id": 7,
+    "title": "Yoga Mat Premium",
+    "category": "Sports",
+    "price": 39.99,
+    "image": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=500",
+    "rating": 4.5,
+    "description": "Extra-thick yoga mat with non-slip surface, eco-friendly materials, and carrying strap. Perfect for yoga, pilates, and fitness."
+  },
+  {
+    "id": 8,
+    "title": "Sunglasses Classic",
+    "category": "Accessories",
+    "price": 149.99,
+    "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=500",
+    "rating": 4.2,
+    "description": "Polarized sunglasses with UV400 protection, durable frame, and timeless design. Protect your eyes in style."
+  },
+  {
+    "id": 9,
+    "title": "Portable Bluetooth Speaker",
+    "category": "Electronics",
+    "price": 49.99,
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=500",
+    "rating": 4.6,
+    "description": "Waterproof portable speaker with 360-degree sound, 12-hour battery life, and deep bass. Perfect for outdoor adventures."
+  },
+  {
+    "id": 10,
+    "title": "Cotton T-Shirt Pack",
+    "category": "Fashion",
+    "price": 34.99,
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500",
+    "rating": 4.4,
+    "description": "Pack of 3 premium cotton t-shirts in assorted colors. Soft, breathable, and perfect for everyday wear."
+  },
+  {
+    "id": 11,
+    "title": "Coffee Maker Deluxe",
+    "category": "Home",
+    "price": 119.99,
+    "image": "https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?w=500",
+    "rating": 4.7,
+    "description": "Programmable coffee maker with thermal carafe, brew strength control, and auto shut-off. Start your day right."
+  },
+  {
+    "id": 12,
+    "title": "Backpack Travel Pro",
+    "category": "Accessories",
+    "price": 79.99,
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500",
+    "rating": 4.5,
+    "description": "Durable travel backpack with laptop compartment, USB charging port, and water-resistant material. Perfect for travelers."
+  },
+  {
+    "id": 13,
+    "title": "Desk Lamp LED",
+    "category": "Home",
+    "price": 44.99,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=500",
+    "rating": 4.3,
+    "description": "Adjustable LED desk lamp with touch control, multiple brightness levels, and USB charging port. Energy-efficient lighting."
+  },
+  {
+    "id": 14,
+    "title": "Fitness Tracker Band",
+    "category": "Electronics",
+    "price": 69.99,
+    "image": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=500",
+    "rating": 4.4,
+    "description": "Advanced fitness tracker with heart rate monitor, sleep tracking, and smartphone notifications. Achieve your health goals."
+  },
+  {
+    "id": 15,
+    "title": "Winter Jacket Premium",
+    "category": "Fashion",
+    "price": 189.99,
+    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500",
+    "rating": 4.8,
+    "description": "Insulated winter jacket with water-resistant outer shell, multiple pockets, and removable hood. Stay warm and stylish."
+  },
+  {
+    "id": 16,
+    "title": "Kitchen Knife Set",
+    "category": "Home",
+    "price": 99.99,
+    "image": "https://images.unsplash.com/photo-1593618998160-e34014e67546?w=500",
+    "rating": 4.6,
+    "description": "Professional 8-piece knife set with high-carbon stainless steel blades, ergonomic handles, and wooden block."
+  },
+  {
+    "id": 17,
+    "title": "Wireless Earbuds Pro",
+    "category": "Electronics",
+    "price": 159.99,
+    "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=500",
+    "rating": 4.7,
+    "description": "True wireless earbuds with active noise cancellation, wireless charging case, and premium sound quality."
+  },
+  {
+    "id": 18,
+    "title": "Dumbbell Set Adjustable",
+    "category": "Sports",
+    "price": 149.99,
+    "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=500",
+    "rating": 4.5,
+    "description": "Adjustable dumbbell set with quick-change weight system, compact design, and durable construction for home workouts."
+  },
+  {
+    "id": 19,
+    "title": "Canvas Sneakers",
+    "category": "Fashion",
+    "price": 54.99,
+    "image": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=500",
+    "rating": 4.2,
+    "description": "Classic canvas sneakers with comfortable insole, durable rubber sole, and timeless design. Perfect for casual wear."
+  },
+  {
+    "id": 20,
+    "title": "Plant Pot Set Ceramic",
+    "category": "Home",
+    "price": 29.99,
+    "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=500",
+    "rating": 4.4,
+    "description": "Set of 3 ceramic plant pots with drainage holes and saucers. Modern design perfect for indoor plants and succulents."
+  },
+  {
+    "id": 21,
+    "title": "Mechanical Keyboard RGB",
+    "category": "Electronics",
+    "price": 129.99,
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=500",
+    "rating": 4.8,
+    "description": "Premium mechanical keyboard with customizable RGB backlighting, tactile switches, and durable aluminum frame for gaming and typing."
+  },
+  {
+    "id": 22,
+    "title": "Leather Wallet Bifold",
+    "category": "Accessories",
+    "price": 39.99,
+    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=500",
+    "rating": 4.5,
+    "description": "Genuine leather bifold wallet with RFID protection, multiple card slots, and slim design. Classic and functional."
+  },
+  {
+    "id": 23,
+    "title": "Air Purifier Smart",
+    "category": "Home",
+    "price": 199.99,
+    "image": "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=500",
+    "rating": 4.7,
+    "description": "HEPA air purifier with smart sensors, app control, and quiet operation. Removes 99.97% of airborne particles."
+  },
+  {
+    "id": 24,
+    "title": "Tennis Racket Pro",
+    "category": "Sports",
+    "price": 179.99,
+    "image": "https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?w=500",
+    "rating": 4.6,
+    "description": "Professional tennis racket with graphite frame, optimal weight distribution, and enhanced sweet spot for powerful shots."
+  },
+  {
+    "id": 25,
+    "title": "Denim Jeans Slim Fit",
+    "category": "Fashion",
+    "price": 69.99,
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=500",
+    "rating": 4.4,
+    "description": "Premium denim jeans with slim fit, stretch fabric, and classic five-pocket design. Comfortable and stylish."
+  },
+  {
+    "id": 26,
+    "title": "Electric Kettle Stainless",
+    "category": "Home",
+    "price": 49.99,
+    "image": "https://images.unsplash.com/photo-1563822249366-3efbb5c8c5ca?w=500",
+    "rating": 4.5,
+    "description": "Fast-boiling electric kettle with temperature control, auto shut-off, and 1.7L capacity. Perfect for tea and coffee lovers."
+  },
+  {
+    "id": 27,
+    "title": "Camera Tripod Professional",
+    "category": "Electronics",
+    "price": 89.99,
+    "image": "https://images.unsplash.com/photo-1606933248010-ef7e86f6e93a?w=500",
+    "rating": 4.6,
+    "description": "Adjustable camera tripod with fluid head, quick-release plate, and carrying bag. Supports up to 10kg weight."
+  },
+  {
+    "id": 28,
+    "title": "Wrist Watch Analog",
+    "category": "Accessories",
+    "price": 249.99,
+    "image": "https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=500",
+    "rating": 4.7,
+    "description": "Elegant analog watch with stainless steel case, leather strap, and water resistance. Timeless sophistication."
+  },
+  {
+    "id": 29,
+    "title": "Resistance Bands Set",
+    "category": "Sports",
+    "price": 24.99,
+    "image": "https://images.unsplash.com/photo-1598289431512-b97b0917affc?w=500",
+    "rating": 4.3,
+    "description": "Set of 5 resistance bands with different strength levels, door anchor, and carrying pouch. Perfect for home workouts."
+  },
+  {
+    "id": 30,
+    "title": "Hoodie Cotton Blend",
+    "category": "Fashion",
+    "price": 59.99,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500",
+    "rating": 4.5,
+    "description": "Comfortable cotton-blend hoodie with kangaroo pocket, adjustable drawstring, and soft fleece lining."
+  },
+  {
+    "id": 31,
+    "title": "Blender High Speed",
+    "category": "Home",
+    "price": 79.99,
+    "image": "https://images.unsplash.com/photo-1585515320310-259814833e62?w=500",
+    "rating": 4.6,
+    "description": "Powerful blender with multiple speed settings, 1.5L capacity, and stainless steel blades. Perfect for smoothies and soups."
+  },
+  {
+    "id": 32,
+    "title": "USB-C Hub Multiport",
+    "category": "Electronics",
+    "price": 44.99,
+    "image": "https://images.unsplash.com/photo-1625948515291-69613efd103f?w=500",
+    "rating": 4.4,
+    "description": "7-in-1 USB-C hub with HDMI, USB 3.0 ports, SD card reader, and power delivery. Essential for laptops."
+  },
+  {
+    "id": 33,
+    "title": "Crossbody Bag Leather",
+    "category": "Accessories",
+    "price": 119.99,
+    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=500",
+    "rating": 4.6,
+    "description": "Stylish leather crossbody bag with adjustable strap, multiple compartments, and secure zipper closure."
+  },
+  {
+    "id": 34,
+    "title": "Basketball Official Size",
+    "category": "Sports",
+    "price": 34.99,
+    "image": "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=500",
+    "rating": 4.5,
+    "description": "Official size basketball with composite leather cover, deep channel design, and excellent grip for indoor and outdoor play."
+  },
+  {
+    "id": 35,
+    "title": "Formal Dress Shirt",
+    "category": "Fashion",
+    "price": 49.99,
+    "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=500",
+    "rating": 4.3,
+    "description": "Classic formal dress shirt with wrinkle-resistant fabric, button-down collar, and tailored fit. Professional elegance."
+  },
+  {
+    "id": 36,
+    "title": "Vacuum Cleaner Cordless",
+    "category": "Home",
+    "price": 249.99,
+    "image": "https://images.unsplash.com/photo-1558317374-067fb5f30001?w=500",
+    "rating": 4.8,
+    "description": "Powerful cordless vacuum with HEPA filtration, multiple attachments, and 60-minute runtime. Lightweight and efficient."
+  },
+  {
+    "id": 37,
+    "title": "Webcam HD 1080p",
+    "category": "Electronics",
+    "price": 69.99,
+    "image": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=500",
+    "rating": 4.5,
+    "description": "Full HD webcam with auto-focus, built-in microphone, and wide-angle lens. Perfect for video calls and streaming."
+  },
+  {
+    "id": 38,
+    "title": "Baseball Cap Adjustable",
+    "category": "Accessories",
+    "price": 19.99,
+    "image": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500",
+    "rating": 4.2,
+    "description": "Classic baseball cap with adjustable strap, breathable fabric, and curved brim. Casual style for everyday wear."
+  },
+  {
+    "id": 39,
+    "title": "Jump Rope Speed",
+    "category": "Sports",
+    "price": 14.99,
+    "image": "https://images.unsplash.com/photo-1611672585731-fa10603fb9e0?w=500",
+    "rating": 4.4,
+    "description": "Adjustable speed jump rope with ball bearings, comfortable handles, and durable cable. Great for cardio workouts."
+  },
+  {
+    "id": 40,
+    "title": "Sweater Wool Blend",
+    "category": "Fashion",
+    "price": 89.99,
+    "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=500",
+    "rating": 4.6,
+    "description": "Cozy wool-blend sweater with crew neck, ribbed cuffs, and soft texture. Perfect for cold weather comfort."
+  },
+  {
+    "id": 41,
+    "title": "4K Monitor 27 inch",
+    "category": "Electronics",
+    "price": 399.99,
+    "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=500",
+    "rating": 4.8,
+    "description": "Ultra HD 4K monitor with IPS panel, HDR support, and 60Hz refresh rate. Perfect for professionals and content creators."
+  },
+  {
+    "id": 42,
+    "title": "Leather Belt Classic",
+    "category": "Accessories",
+    "price": 34.99,
+    "image": "https://images.unsplash.com/photo-1624222247344-550fb60583bb?w=500",
+    "rating": 4.4,
+    "description": "Genuine leather belt with reversible design, metal buckle, and adjustable fit. Versatile and durable."
+  },
+  {
+    "id": 43,
+    "title": "Bedsheet Set Cotton",
+    "category": "Home",
+    "price": 54.99,
+    "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=500",
+    "rating": 4.5,
+    "description": "Premium cotton bedsheet set with fitted sheet, flat sheet, and pillowcases. Soft, breathable, and easy care."
+  },
+  {
+    "id": 44,
+    "title": "Soccer Ball Professional",
+    "category": "Sports",
+    "price": 29.99,
+    "image": "https://images.unsplash.com/photo-1614632537423-1e6c2e7e0aab?w=500",
+    "rating": 4.6,
+    "description": "FIFA-approved soccer ball with thermal bonded construction, excellent air retention, and superior flight characteristics."
+  },
+  {
+    "id": 45,
+    "title": "Blazer Formal Men",
+    "category": "Fashion",
+    "price": 159.99,
+    "image": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=500",
+    "rating": 4.7,
+    "description": "Tailored formal blazer with notch lapel, two-button closure, and slim fit. Professional sophistication."
+  },
+  {
+    "id": 46,
+    "title": "Table Lamp Modern",
+    "category": "Home",
+    "price": 64.99,
+    "image": "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?w=500",
+    "rating": 4.4,
+    "description": "Modern table lamp with fabric shade, metal base, and warm ambient lighting. Perfect for bedside or desk."
+  },
+  {
+    "id": 47,
+    "title": "Power Bank 20000mAh",
+    "category": "Electronics",
+    "price": 39.99,
+    "image": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=500",
+    "rating": 4.5,
+    "description": "High-capacity power bank with fast charging, dual USB ports, and LED indicator. Keep your devices powered on the go."
+  },
+  {
+    "id": 48,
+    "title": "Scarf Wool Winter",
+    "category": "Accessories",
+    "price": 29.99,
+    "image": "https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?w=500",
+    "rating": 4.3,
+    "description": "Soft wool scarf with classic pattern, generous length, and warm insulation. Essential winter accessory."
+  },
+  {
+    "id": 49,
+    "title": "Cycling Helmet",
+    "category": "Sports",
+    "price": 49.99,
+    "image": "https://images.unsplash.com/photo-1557438159-51eec7a6c9e8?w=500",
+    "rating": 4.6,
+    "description": "Lightweight cycling helmet with adjustable fit, ventilation system, and impact-resistant shell. Safety first."
+  },
+  {
+    "id": 50,
+    "title": "Polo Shirt Cotton",
+    "category": "Fashion",
+    "price": 44.99,
+    "image": "https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?w=500",
+    "rating": 4.4,
+    "description": "Classic cotton polo shirt with ribbed collar, short sleeves, and comfortable fit. Smart casual style."
+  },
+  {
+    "id": 51,
+    "title": "Toaster 4-Slice",
+    "category": "Home",
+    "price": 59.99,
+    "image": "https://images.unsplash.com/photo-1585515319428-0e4d0d6e2c3c?w=500",
+    "rating": 4.5,
+    "description": "Stainless steel 4-slice toaster with adjustable browning control, cancel button, and removable crumb tray."
+  },
+  {
+    "id": 52,
+    "title": "Graphics Tablet Digital",
+    "category": "Electronics",
+    "price": 179.99,
+    "image": "https://images.unsplash.com/photo-1612198188060-c7c2a3b66eae?w=500",
+    "rating": 4.7,
+    "description": "Professional graphics tablet with pressure-sensitive pen, customizable buttons, and large active area for digital artists."
+  },
+  {
+    "id": 53,
+    "title": "Tie Silk Premium",
+    "category": "Accessories",
+    "price": 24.99,
+    "image": "https://images.unsplash.com/photo-1589756823695-278bc8356c60?w=500",
+    "rating": 4.3,
+    "description": "Pure silk tie with classic pattern, hand-stitched construction, and elegant finish. Perfect for formal occasions."
+  },
+  {
+    "id": 54,
+    "title": "Foam Roller Massage",
+    "category": "Sports",
+    "price": 19.99,
+    "image": "https://images.unsplash.com/photo-1599058917212-d750089bc07e?w=500",
+    "rating": 4.5,
+    "description": "High-density foam roller for muscle recovery, trigger point therapy, and flexibility exercises. Essential for athletes."
+  },
+  {
+    "id": 55,
+    "title": "Cardigan Knit",
+    "category": "Fashion",
+    "price": 74.99,
+    "image": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=500",
+    "rating": 4.4,
+    "description": "Comfortable knit cardigan with button closure, front pockets, and relaxed fit. Layering essential."
+  },
+  {
+    "id": 56,
+    "title": "Wall Clock Modern",
+    "category": "Home",
+    "price": 34.99,
+    "image": "https://images.unsplash.com/photo-1563861826100-9cb868fdbe1c?w=500",
+    "rating": 4.3,
+    "description": "Silent wall clock with modern design, clear numbers, and battery operation. Stylish timekeeping for any room."
+  },
+  {
+    "id": 57,
+    "title": "External SSD 1TB",
+    "category": "Electronics",
+    "price": 129.99,
+    "image": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?w=500",
+    "rating": 4.8,
+    "description": "Portable external SSD with USB 3.2 Gen 2, fast read/write speeds, and compact design. Reliable storage solution."
+  },
+  {
+    "id": 58,
+    "title": "Handbag Tote Leather",
+    "category": "Accessories",
+    "price": 139.99,
+    "image": "https://images.unsplash.com/photo-1564422170194-896b89110ef8?w=500",
+    "rating": 4.6,
+    "description": "Spacious leather tote bag with interior pockets, sturdy handles, and elegant design. Perfect for work or shopping."
+  },
+  {
+    "id": 59,
+    "title": "Badminton Racket Set",
+    "category": "Sports",
+    "price": 44.99,
+    "image": "https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?w=500",
+    "rating": 4.4,
+    "description": "Lightweight badminton racket set with two rackets, shuttlecocks, and carrying case. Great for recreational play."
+  },
+  {
+    "id": 60,
+    "title": "Chinos Pants Slim",
+    "category": "Fashion",
+    "price": 64.99,
+    "image": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=500",
+    "rating": 4.5,
+    "description": "Slim-fit chinos with stretch fabric, classic styling, and versatile color. Perfect for smart casual occasions."
+  }
+]
