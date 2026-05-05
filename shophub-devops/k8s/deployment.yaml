@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: shophub-deployment
+  labels:
+    app: shophub
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: shophub
+  template:
+    metadata:
+      labels:
+        app: shophub
+    spec:
+      containers:
+      - name: shophub
+        image: sarvnoorkaur/shophub:latest # Update with your Docker Hub username
+        ports:
+        - containerPort: 3000
+        imagePullPolicy: Always
